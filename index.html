@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLWAY — Твоя наступна найкраща історія</title>
+  <!-- Підключення таблиці стилів з переходами, трансформаціями та анімаціями (МОДУЛЬ 07) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА З БУРГЕРОМ -->
+  <header class="header">
+    <div class="header-container">
+      <div class="logo-box">
+        <span class="logo-text">SOLWAY</span>
+      </div>
+
+      <!-- Чекбокс для перемикання меню без JS -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+      <!-- Іконка бургера -->
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+        <span></span>
+      </label>
+
+      <!-- Навігація -->
+      <nav class="nav">
+        <ul class="menu">
+          <li><a href="#">Головна</a></li>
+          <li><a href="#foreign">Тури за кордон</a></li>
+          <li><a href="#ukraine">Тури по Україні</a></li>
+          <li><a href="#pricing">Пакети</a></li>
+          <li><a href="#why-us">Чому нас обирають</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+380671234567" class="phone-btn" aria-label="Зателефонувати">📞</a>
+    </div>
+  </header>
+
+  <!-- БАННЕР -->
+  <!-- Елементи всередині .hero з'являються послідовно через @keyframes (МОДУЛЬ 07) -->
+  <section class="hero">
+    <h1>ТВОЯ НАСТУПНА НАЙКРАЩА ІСТОРІЯ ПОЧИНАЄТЬСЯ ТУТ РАЗОМ ІЗ SOLWAY</h1>
+    <p>Пакетні та авторські тури для будь-якого бюджету</p>
+    <a href="#best-tours" class="btn btn--cyan">ПІДІБРАТИ ТУР</a>
+  </section>
+
+  <!-- НАЙКРАЩІ ТУРИ -->
+  <section class="container" id="best-tours">
+    <div class="section-header">
+      <h2 class="section-title">НАЙКРАЩІ ТУРИ</h2>
+      <p class="section-subtitle">Відкрийте для себе найпопулярніші напрямки цього сезону</p>
+    </div>
+
+    <div class="tours-grid">
+      <!-- Болгарія -->
+      <!-- Картки мають підйом при наведенні та плавне масштабування фото всередині (МОДУЛЬ 07) -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--hit">ХІТ ПРОДАЖІВ</span>
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Болгарія Морський Берег">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">БОЛГАРІЯ: Сонячний берег</h3>
+          <div class="location">📍 Болгарія</div>
+          <p class="description">Морський релакс та відпочинок</p>
+          <div class="details-info">⏱ 7 днів / 6 ночей • Все включено</div>
+          <div class="card-footer">
+            <div class="price-label">від 14200 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Італія -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--sale">АКЦІЯ</span>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Доломітові Альпи Природа">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">ІТАЛІЯ: Доломітові Альпи</h3>
+          <div class="location">📍 Італія</div>
+          <p class="description">Альпійська казка та чарівні озера</p>
+          <div class="details-info">⏱ 6 днів / 5 ночей • Сніданки</div>
+          <div class="card-footer">
+            <div class="price-label">від 22000 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Закарпаття -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--top">ТОП ВИБІР</span>
+          <img src="depositphotos_56713281-stock-photo-mountain-lake-in-the-forest.jpg" alt="Закарпаття Гірська Природа">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">УКРАЇНА: Закарпаття</h3>
+          <div class="location">📍 Україна</div>
+          <p class="description">Магія магнолій та термали</p>
+          <div class="details-info">⏱ 4 дні / 3 ночі • Екскурсійний</div>
+          <div class="card-footer">
+            <div class="price-label">від 6800 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ТУРИ ПО УКРАЇНІ -->
+  <section class="container" id="ukraine" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">Тури по Україні</h2>
+    </div>
+
+    <div class="tours-grid">
+      <!-- Карпати -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--hit">ХІТ ПРОДАЖІВ</span>
+          <img src="pngtree-view-of-misty-fog-mountains-in-autumn-carpathians-ukraine-image_15860264.jpg" alt="Осінні Карпати в тумані">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">УКРАЇНА: Магічні Карпати</h3>
+          <div class="location">📍 Україна</div>
+          <p class="description">Підйом на Говерлу, Гуцульщина та водоспади</p>
+          <div class="details-info">⏱ 5 днів / 4 ночі • Активний відпочинок</div>
+          <div class="card-footer">
+            <div class="price-label">від 5600 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Кам'янець та Бакота -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--sale">АКЦІЯ</span>
+          <img src="depositphotos_87313218-stock-photo-medieval-castle-fortress-in-kamenetz.jpg" alt="Кам'янець-Подільська фортеця та Дністер">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">УКРАЇНА: Кам'янець та Бакота</h3>
+          <div class="location">📍 Україна</div>
+          <p class="description">Велична фортеця та круїз Дністровським каньйоном</p>
+          <div class="details-info">⏱ 3 дні / 2 ночі • Екскурсійний</div>
+          <div class="card-footer">
+            <div class="price-label">від 3900 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Чернівці та Заліщики -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--top">ТОП ВИБІР</span>
+          <img src="depositphotos_168238240-stock-photo-chernivtsi-ukraine-april-2017-residence.jpg" alt="Чернівецький національний університет">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">УКРАЇНА: Чернівці та Заліщики</h3>
+          <div class="location">📍 Україна</div>
+          <p class="description">«Український Париж», Резиденція та панорама Дністра</p>
+          <div class="details-info">⏱ 2 дні / 1 ніч • Екскурсійний</div>
+          <div class="card-footer">
+            <div class="price-label">від 2900 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ТУРИ ЗА КОРДОН -->
+  <section class="container" id="foreign" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">Тури за кордон</h2>
+    </div>
+
+    <div class="tours-grid">
+      <!-- Греція -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--hit">ХІТ ПРОДАЖІВ</span>
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Греція Острів Природа Море">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">ГРЕЦІЯ: Острів Крит</h3>
+          <div class="location">📍 Греція</div>
+          <p class="description">Егейське море, піщані пляжі та антична історія</p>
+          <div class="details-info">⏱ 7 днів / 6 ночей • Все включено</div>
+          <div class="card-footer">
+            <div class="price-label">від 18500 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Іспанія -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--sale">АКЦІЯ</span>
+          <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=800&q=80" alt="Панорама Іспанії">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">ІСПАНІЯ: Барселона та Коста-Брава</h3>
+          <div class="location">📍 Іспанія</div>
+          <p class="description">Архітектура Гауді, Середземне море та фламенко</p>
+          <div class="details-info">⏱ 8 днів / 7 ночей • Сніданки</div>
+          <div class="card-footer">
+            <div class="price-label">від 24000 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Туреччина -->
+      <article class="tour-card">
+        <div class="card-image-container">
+          <span class="badge badge--top">ТОП ВИБІР</span>
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80" alt="Туреччина Стамбул Босфор">
+        </div>
+        <div class="card-content">
+          <h3 class="card-title">ТУРЕЧЧИНА: Анталія та Каппадокія</h3>
+          <div class="location">📍 Туреччина</div>
+          <p class="description">Політ на повітряних кулях та море</p>
+          <div class="details-info">⏱ 6 днів / 5 ночей • Ultra All Inclusive</div>
+          <div class="card-footer">
+            <div class="price-label">від 16900 грн</div>
+            <a href="#booking-section" class="btn btn--yellow">Детальніше</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ЧОМУ ОБИРАЮТЬ SOLWAY -->
+  <section class="container" id="why-us" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">Чому обирають Solway</h2>
+    </div>
+
+    <div class="why-us-grid">
+      <article class="why-card">
+        <div class="why-icon">💙</div>
+        <h3>Надійність</h3>
+        <p>5+ років на ринку, сотні задоволених клієнтів</p>
+      </article>
+
+      <article class="why-card">
+        <div class="why-icon">🎧</div>
+        <h3>Підтримка 24/7</h3>
+        <p>Супровід особистого менеджера протягом усієї поїздки</p>
+      </article>
+
+      <article class="why-card">
+        <div class="why-icon">💳</div>
+        <h3>Зручна оплата</h3>
+        <p>Можливість бронювання з авансом від 20% або розстрочка</p>
+      </article>
+
+      <article class="why-card">
+        <div class="why-icon">✈️</div>
+        <h3>Індивідуальний підбір</h3>
+        <p>Підберемо готель та маршрут під будь-який бюджет</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- МОДУЛЬ 06: БЛОК З ЦІНАМИ (3 ПАКЕТИ) -->
+  <section class="container" id="pricing" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">ПАКЕТИ ПОДОРОЖЕЙ</h2>
+      <p class="section-subtitle">Оберіть формат супроводу та бронювання під ваш бюджет</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Пакет 1 -->
+      <article class="price-card">
+        <h3 class="price-card__title">Базовий</h3>
+        <div class="price-card__amount">від 3 900 грн</div>
+        <ul class="price-card__list">
+          <li>✓ Підбір готового туру з каталогу</li>
+          <li>✓ Бронювання проживання та трансферу</li>
+          <li>✓ Консультація менеджера в робочий час</li>
+        </ul>
+        <a href="#booking-section" class="btn btn--outline price-card__btn">Обрати пакет</a>
+      </article>
+
+      <!-- Пакет 2 (виділений центральний) -->
+      <article class="price-card price-card--featured">
+        <span class="price-card__badge">Найпопулярніший</span>
+        <h3 class="price-card__title">Оптимальний</h3>
+        <div class="price-card__amount">від 8 500 грн</div>
+        <ul class="price-card__list">
+          <li>✓ Індивідуальний маршрут під ваш бюджет</li>
+          <li>✓ Підтримка менеджера 24/7 у поїздці</li>
+          <li>✓ Аванс від 20% або розстрочка</li>
+          <li>✓ Перевірка документів та страхування</li>
+        </ul>
+        <a href="#booking-section" class="btn btn--yellow price-card__btn">Обрати пакет</a>
+      </article>
+
+      <!-- Пакет 3 -->
+      <article class="price-card">
+        <h3 class="price-card__title">Авторський VIP</h3>
+        <div class="price-card__amount">від 16 900 грн</div>
+        <ul class="price-card__list">
+          <li>✓ Повністю авторський маршрут «під ключ»</li>
+          <li>✓ Особистий координатор 24/7</li>
+          <li>✓ Преміальні готелі та екскурсії</li>
+        </ul>
+        <a href="#booking-section" class="btn btn--outline price-card__btn">Обрати пакет</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- МОДУЛЬ 05: ТАБЛИЦЯ ТА ФОРМА -->
+  <section class="container" id="booking-section" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">ПОРІВНЯННЯ НАПРЯМКІВ ТА ЗАЯВКА</h2>
+      <p class="section-subtitle">Оберіть напрямок у таблиці або залиште заявку на підбір туру</p>
+    </div>
+
+    <!-- Таблиця з даними -->
+    <div class="table-wrapper">
+      <table class="tours-table">
+        <thead>
+          <tr>
+            <th>Напрямок</th>
+            <th>Країна / Регіон</th>
+            <th>Тривалість</th>
+            <th>Харчування</th>
+            <th>Вартість</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Сонячний берег</td>
+            <td>Болгарія</td>
+            <td>7 днів / 6 ночей</td>
+            <td>Все включено</td>
+            <td>від 14 200 грн</td>
+          </tr>
+          <tr>
+            <td>Доломітові Альпи</td>
+            <td>Італія</td>
+            <td>6 днів / 5 ночей</td>
+            <td>Сніданки</td>
+            <td>від 22 000 грн</td>
+          </tr>
+          <tr>
+            <td>Закарпаття</td>
+            <td>Україна</td>
+            <td>4 дні / 3 ночі</td>
+            <td>Екскурсійний</td>
+            <td>від 6 800 грн</td>
+          </tr>
+          <tr>
+            <td>Магічні Карпати</td>
+            <td>Україна</td>
+            <td>5 днів / 4 ночі</td>
+            <td>Активний відпочинок</td>
+            <td>від 5 600 грн</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Форма зворотного зв'язку -->
+    <form class="tour-form" action="https://formspree.io/f/mljbwrad" method="post">
+      <fieldset class="form-group">
+        <legend class="form-legend">Контактні дані</legend>
+
+        <div class="form-field">
+          <label for="client-name">Ваше ім’я</label>
+          <input type="text" id="client-name" name="client_name" placeholder="Наприклад, Анна-Марія" required minlength="2">
+        </div>
+
+        <div class="form-field">
+          <label for="client-phone">Телефон</label>
+          <input type="tel" id="client-phone" name="client_phone" placeholder="+380 (67) 000-00-00" required>
+        </div>
+
+        <div class="form-field">
+          <label for="client-email">Email</label>
+          <input type="email" id="client-email" name="client_email" placeholder="name@example.com" required>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-group">
+        <legend class="form-legend">Побажання до подорожі</legend>
+
+        <div class="form-field">
+          <label for="tour-destination">Бажаний напрямок</label>
+          <input type="text" id="tour-destination" name="destination" placeholder="Карпати, Італія, Греція...">
+        </div>
+
+        <div class="form-field">
+          <label for="tour-date">Орієнтовна дата виїзду</label>
+          <input type="date" id="tour-date" name="departure_date">
+        </div>
+
+        <div class="form-field">
+          <label for="tour-people">Кількість мандрівників</label>
+          <input type="number" id="tour-people" name="people_count" min="1" max="20" value="2">
+        </div>
+
+        <div class="form-field form-checkbox">
+          <input type="checkbox" id="agree-policy" name="agree_policy" required>
+          <label for="agree-policy">Погоджуюсь на обробку персональних даних</label>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn btn--yellow btn--block">Надіслати заявку</button>
+    </form>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer id="contacts" class="footer">
+    <!-- Фонове відео футера -->
+    <video class="footer-bg-video" autoplay muted loop playsinline>
+      <source src="11994858_2160_3840_60fps.mp4" type="video/mp4">
+    </video>
+    <!-- Напівпрозорий темно-синій шар для читабельності тексту -->
+    <div class="footer-overlay"></div>
+
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>SOLWAY</h2>
+        <p>Твій майбутній туроператор для незабутніх подорожей.</p>
+        <p>Гарантуємо захоплюючу подорож та неймовірні враження.</p>
+        <p>Ваша поїздка буде веселою та комфортною.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Навігація</h3>
+        <ul>
+          <li><a href="#">Головна</a></li>
+          <li><a href="#foreign">Тури за кордон</a></li>
+          <li><a href="#ukraine">Тури по Україні</a></li>
+          <li><a href="#pricing">Пакети</a></li>
+          <li><a href="#why-us">Чому обирають Solway</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Контакти</h3>
+        <p>📍 м. Львів, вул. Городоцька, 120</p>
+        <p>📞 +380 (67) 123-45-67</p>
+        <p>✉️ info@solway.ua</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Графік роботи</h3>
+        <p>Пн–Пт: 09:00 – 19:00</p>
+        <p>Сб: 10:00 – 16:00</p>
+        <p>Нд: вихідний</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom-line"></div>
+  </footer>
+
+</body>
+</html>
